@@ -10,7 +10,9 @@
 [strawpage](https://cynariyuri.straw.page) ‎ ‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎[rentry](https://rentry.co/angelicdxve)‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎ ‎ ‎‎[pronouns page](https://en.pronouns.page/@oceance)‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ [atabook](https://oceance.atabook.org)‎
 
 <div align="center">
-𝓜ain 𝓐cc: @hearts4cyno
+𝓜ain 𝓐cc:   
+  
+[@hearts4cyno](https://github.com/hearts4cyno)
 
 <div align="center">
 (˶ˆᗜˆ˵)
