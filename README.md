@@ -10,4 +10,10 @@
 [strawpage](https://short-n-sweet.straw.page)‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎[rentry](https://rentry.co/navisun)‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎ ‎ ‎‎[pronouns page](https://en.pronouns.page/@oceance)‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎‎ ‎ [atabook](https://oceance.atabook.org)‎
 
 <div align="center">
+𝓜ain 𝓐cc: @hearts4cyno
+
+<div align="center">
+(˶ˆᗜˆ˵)
+
+<div align="center">
 <src="<a href="https://ibb.co/JL836jC"><img src="https://i.ibb.co/h5rYQFC/IMG-2223.png" alt="IMG-2223" border="0"></a>
